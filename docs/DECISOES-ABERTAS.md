@@ -25,4 +25,4 @@ Cada item tem uma **proposta padrão**. Responder "ok em tudo" já destrava a ex
 
 - Isto é **produto para vender/implantar em clínicas** (via kit do Raio-X) ou **projeto aberto/curso**? Muda o que vem depois do v1 (guia, licença, deploy), não o v1.
 - Tem uma **clínica real** para o piloto (horários, serviços, FAQ verdadeiros)? Se sim, eu troco o `exemplos/clinica.json`.
-- Quer que o **painel da recepção** seja só funcional (padrão) ou já com o visual ARCKHé AI?
+- Quer que o **painel da recepção** seja só funcional (padrão) ou já com o visual ARCKHÉ AI?

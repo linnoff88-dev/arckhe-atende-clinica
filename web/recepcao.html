@@ -1,4 +1,33 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recepção · Atendimento</title><link rel="stylesheet" href="/web/style.css"><script src="/web/recepcao.js" defer></script></head><body><header><h1>Recepção</h1><a href="/">Chat do paciente</a></header><main><form id="login" class="row"><label>Token da recepção<input id="token" type="password" required autocomplete="off"></label><button>Entrar</button></form><p id="aviso" role="status" class="notice"></p><div id="painel" hidden><div class="row"><p class="muted">O token fica apenas nesta aba. Atualize para consultar novas mensagens.</p><button id="atualizar" class="secondary">Atualizar dados</button><button id="sair" class="secondary">Sair</button></div><nav aria-label="áreas da recepção"><a href="#agenda">Agenda</a><a href="#fila-humano">Fila humana</a><a href="#pacientes">Pacientes</a><a href="#profissionais">Profissionais</a><a href="#servicos">Serviços</a><a href="#faq">FAQ</a><a href="#bloqueios">Bloqueios</a><a href="#saida">Saída</a><a href="#campanhas">Campanhas</a><a href="#raiox">Raio-X</a></nav>
+<!doctype html><html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recepção · Atendimento</title><link rel="stylesheet" href="/web/style.css"><script src="/web/recepcao.js" defer></script><style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
+</head><body><header><h1>Recepção</h1><a href="/">Chat do paciente</a></header><main><form id="login" class="row"><label>Token da recepção<input id="token" type="password" required autocomplete="off"></label><button>Entrar</button></form><p id="aviso" role="status" class="notice"></p><div id="painel" hidden><div class="row"><p class="muted">O token fica apenas nesta aba. Atualize para consultar novas mensagens.</p><button id="atualizar" class="secondary">Atualizar dados</button><button id="sair" class="secondary">Sair</button></div><nav aria-label="áreas da recepção"><a href="#agenda">Agenda</a><a href="#fila-humano">Fila humana</a><a href="#pacientes">Pacientes</a><a href="#profissionais">Profissionais</a><a href="#servicos">Serviços</a><a href="#faq">FAQ</a><a href="#bloqueios">Bloqueios</a><a href="#saida">Saída</a><a href="#campanhas">Campanhas</a><a href="#raiox">Raio-X</a></nav>
 <section id="agenda"><h2>Agenda</h2><form id="filtro-agenda" class="row"><label>De<input name="de" type="date" required></label><label>Até<input name="ate" type="date" required></label><label>Profissional<select name="profissional" data-options="profissionais" data-all="Todos"></select></label><button>Consultar agenda</button></form><div id="lista-agenda"></div><details><summary>Novo agendamento ou lista de espera</summary><form id="novo-agendamento" class="row"><label>Paciente<select name="paciente_id" data-options="pacientes" required></select></label><label>Serviço<select name="servico" data-options="servicos" required></select></label><label>Data<input name="data" type="date" required></label><button type="button" id="buscar-horarios" class="secondary">Buscar horários</button><label>Horário livre<select name="horario" id="horarios"></select></label><button>Agendar</button><button type="button" id="espera" class="secondary">Adicionar à espera</button></form></details></section>
 <section id="fila-humano"><h2>Fila humana</h2><div id="lista-fila"></div></section>
 <section id="pacientes"><h2>Pacientes</h2><form id="buscar-pacientes" class="row"><label>Nome ou telefone<input name="busca" type="search"></label><button>Buscar</button></form><div id="lista-pacientes"></div><details><summary>Cadastrar paciente</summary><form id="novo-paciente" class="row"><label>Nome<input name="nome" required></label><label>Telefone<input name="telefone" type="tel" required></label><label>E-mail<input name="email" type="email"></label><label>Nascimento<input name="nascimento" type="date"></label><label class="check"><input name="consentimento_marketing" type="checkbox">Consentiu em receber campanhas</label><button>Cadastrar</button></form></details></section>
