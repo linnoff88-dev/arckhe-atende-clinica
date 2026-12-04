@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Atende Clínica](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-atende-clinica/guia/en/)
+[![Atende Clínica](https://linnoff88-dev.github.io/arckhe-atende-clinica/guia/)](https://linnoff88-dev.github.io/arckhe-atende-clinica/guia/en/)
 
 ## 📖 User guide
 
